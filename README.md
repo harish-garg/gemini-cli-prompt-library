@@ -19,13 +19,13 @@ A curated library of high-quality, professionally crafted prompts for common dev
 Install the extension using the Gemini CLI:
 
 ```bash
-gemini extensions install yourusername/prompt-library-extension
+gemini extensions install https://github.com/harish-garg/gemini-cli-prompt-library
 ```
 
 Or install from a local directory:
 
 ```bash
-git clone https://github.com/yourusername/prompt-library-extension.git
+git clone https://github.com/harish-garg/prompt-library-extension.git
 cd prompt-library-extension
 gemini extensions link .
 ```
