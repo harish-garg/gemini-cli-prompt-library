@@ -48,4 +48,12 @@ Analyze and improve the following prompt:
 - Are examples provided?
 - Is the level of detail clear?
 
-**
+**Improvements:**
+- Define clear output structure
+- Add examples of desired output
+- Specify level of detail required
+
+## Final Improved Prompt
+
+Provide the final, improved version of the prompt below, followed by a brief summary of the changes made and why they improve the original.
+"""
