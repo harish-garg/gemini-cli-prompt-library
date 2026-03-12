@@ -1,0 +1,44 @@
+description = "Suggest potential bug fixes and improvements for code."
+prompt = """
+# Suggest Bug Fixes
+
+Please analyze the following code and suggest potential fixes and improvements:
+
+```
+{{args}}
+```
+
+Focus on:
+
+## 1. Correctness & Reliability
+- Identify any logical errors, off-by-one errors, or incorrect assumptions.
+- Check for potential memory leaks, resource leaks, or race conditions.
+- Ensure that edge cases and error conditions are handled correctly.
+
+## 2. Performance & Efficiency
+- Look for areas where the code could be more efficient or performant.
+- Identify any unnecessary computations, redundant data copies, or inefficient algorithms.
+- Suggest ways to optimize resource usage and reduce latency.
+
+## 3. Readability & Maintainability
+- Recommend improvements to code structure, naming conventions, and organization.
+- Suggest ways to make the code more concise, clear, and easy to understand.
+- Identify opportunities for refactoring and simplification.
+
+## 4. Security & Robustness
+- Check for common security vulnerabilities (e.g., injection, XSS, buffer overflows).
+- Ensure that sensitive data is handled securely and that inputs are properly validated.
+- Suggest ways to make the code more robust and resilient to failures.
+
+## 5. Best Practices & Idioms
+- Recommend the use of more modern or idiomatic language features and libraries.
+- Suggest ways to follow established coding standards and best practices.
+
+For each suggested fix or improvement, provide:
+1. **Description of the Issue**: What is wrong or could be better?
+2. **Impact**: Why is it important to fix or improve this?
+3. **Suggested Change**: Provide a clear explanation and code example of the proposed fix.
+4. **Alternative Approaches**: Are there other ways to achieve the same result?
+
+Provide a comprehensive and actionable set of recommendations that will help improve the overall quality and reliability of the code.
+"""

@@ -1,0 +1,39 @@
+description = "Explain complex code snippets in detail."
+prompt = """
+# Explain Code
+
+Please provide a detailed and clear explanation of the following code:
+
+```
+{{args}}
+```
+
+Focus on:
+
+## 1. High-Level Summary
+- What is the primary purpose of this code?
+- What problem does it solve?
+- What are the main inputs and outputs?
+
+## 2. Step-by-Step Breakdown
+- Explain the logic flow from beginning to end.
+- Describe what each significant function, class, or block of code is doing.
+- Identify the key data structures and how they are used.
+
+## 3. Key Concepts & Patterns
+- What programming concepts (e.g., recursion, concurrency, inheritance) are being used?
+- Are there any recognizable design patterns (e.g., Singleton, Observer, Factory)?
+- How does the code interact with external libraries or APIs?
+
+## 4. Edge Cases & Error Handling
+- How does the code handle unexpected or invalid input?
+- Are there any potential pitfalls or common errors that could occur?
+- What happens if an external resource is unavailable?
+
+## 5. Potential Improvements
+- Are there any areas where the code could be more efficient or readable?
+- Could any parts be refactored for better maintainability?
+- Are there more modern or idiomatic ways to achieve the same result?
+
+Provide a clear and concise explanation that is easy for both beginners and experienced developers to understand. Use analogies and examples where helpful.
+"""

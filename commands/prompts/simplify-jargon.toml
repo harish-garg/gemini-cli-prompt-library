@@ -1,0 +1,31 @@
+description = "Simplify complex technical jargon into easy-to-understand language."
+prompt = """
+# Simplify Technical Jargon
+
+Please explain the following technical concepts or jargon in simple, easy-to-understand language:
+
+{{args}}
+
+Focus on:
+
+## 1. Core Meaning
+- What does the concept or term actually mean in plain English?
+- What is the fundamental idea behind it?
+
+## 2. Real-World Analogy
+- Provide a clear and relatable analogy from everyday life.
+- How can the concept be explained using a familiar example?
+
+## 3. Importance & Context
+- Why is this concept or term important in a technical context?
+- Where is it commonly used and what problem does it solve?
+
+## 4. Simple Example
+- Provide a simple and clear example of how the concept or term is used in practice.
+- Use plain language and avoid any further jargon.
+
+## 5. Key Takeaways
+- What are the most important things to remember about this concept or term?
+
+Provide an explanation that is accessible to someone with little to no technical background, while still accurately conveying the core meaning and importance of the concept.
+"""
