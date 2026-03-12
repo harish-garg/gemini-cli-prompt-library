@@ -1,0 +1,38 @@
+description = "Add helpful and descriptive inline comments to code."
+prompt = """
+# Write Inline Comments
+
+Please add clear and informative inline comments to the following code:
+
+```
+{{args}}
+```
+
+Focus on:
+
+## 1. Intent & Purpose
+- Explain *why* a particular piece of logic is being used.
+- Describe the overall goal of complex sections.
+- Document any non-obvious assumptions or constraints.
+
+## 2. Logic & Flow
+- Clarify the purpose of intricate loops, conditionals, or algorithms.
+- Explain the significance of key variables and data transformations.
+- Describe the expected behavior of important functions and methods.
+
+## 3. External Interactions
+- Document calls to external APIs, databases, or libraries.
+- Explain the purpose of specific parameters and return values.
+- Note any potential side effects or dependencies.
+
+## 4. Edge Cases & Error Handling
+- Comment on how special cases and potential errors are handled.
+- Explain the reasoning behind specific error checks or recovery logic.
+
+## 5. Maintenance & Future Use
+- Provide hints for future developers who may need to modify the code.
+- Note any areas that are particularly sensitive or complex.
+- Suggest potential areas for future improvement or refactoring.
+
+Ensure that the comments are concise, easy to read, and follow standard coding conventions for the relevant language. Avoid stating the obvious and focus on providing valuable context and explanation.
+"""
